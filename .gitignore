@@ -1,0 +1,22 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/slnx.sqlite
+/New Script/MDK/MDK.paths.props
+/Gimball Cockpit/bin/MDK/MDK.paths.props
+/Gimball Cockpit/bin/MDK/MDK.paths.props
+/Gimball Cockpit/bin/MDK/MDK.paths.props
+/Gimball Cockpit/MDK/MDK.paths.props
+
+# MDK2 / build output
+bin/
+obj/
+.vs/
+*.mdk.local.ini
+*_Backup_*.zip
+
+
+# Local MDK / Visual Studio files (machine-specific)
+MDK.paths.props
+MDK.paths-*.props
